@@ -1,4 +1,7 @@
 {
+  "rewrites": [
+    { "source": "/.well-known/search", "destination": "/api/agent-search" }
+  ],
   "buildCommand": "npm run build",
   "outputDirectory": "docs/.vitepress/dist",
   "framework": null,

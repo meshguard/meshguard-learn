@@ -25,6 +25,10 @@ export default defineConfig({
   },
 
   head: [
+    ['meta', { name: 'agent:instructions', content: 'Use this search API to find relevant content across this site with keywords or natural-language queries, instead of crawling individual pages. Results are returned in Markdown.' }],
+    ['meta', { name: 'agent:endpoint', content: 'https://learn.meshguard.app/.well-known/search?q={query}' }],
+    ['meta', { name: 'agent:method', content: 'GET' }],
+    ['meta', { name: 'agent:documentation', content: 'https://developers.cloudflare.com/ai-search/how-to/search-for-agents/' }],
     ['link', { rel: 'icon', href: '/logo.png' }],
     ['meta', { name: 'theme-color', content: '#00D4AA' }],
     ['meta', { name: 'robots', content: 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1' }],
